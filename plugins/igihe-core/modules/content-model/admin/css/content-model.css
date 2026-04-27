@@ -1,0 +1,369 @@
+/* ---- Base fields ---- */
+.igihe-content-model-fields {
+	display: grid;
+	gap: 12px;
+}
+.igihe-content-model-fields label {
+	margin-bottom: -4px;
+}
+
+/* ---- Media field ---- */
+.igihe-media-controls {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.igihe-media-id-display {
+	max-width: 120px;
+}
+.igihe-media-preview {
+	margin-top: 8px;
+}
+.igihe-media-thumb {
+	max-width: 120px;
+	height: auto;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+/* ---- Grid layout: 6 equal columns ---- */
+.igihe-content-model-wrap .igihe-content-model-grid {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: 16px;
+	margin-top: 16px;
+}
+
+/* ---- Base card ---- */
+.igihe-content-model-wrap .igihe-content-model-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 16px;
+	min-width: 0;
+	grid-column: auto / auto;
+}
+.igihe-content-model-wrap .igihe-content-model-card h2 {
+	margin-top: 0;
+}
+.igihe-content-model-wrap .igihe-content-model-card-danger {
+	border-color: #d63638;
+}
+.igihe-content-model-wrap .igihe-content-model-card-danger h2 {
+	color: #b32d2e;
+}
+
+/* ---- Card span helpers ---- */
+.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-2 { grid-column: span 2 / span 2; }
+.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-3 { grid-column: span 3 / span 3; }
+.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-4 { grid-column: span 4 / span 4; }
+.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-5 { grid-column: span 5 / span 5; }
+.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-6 { grid-column: span 6 / span 6; }
+
+/* ---- PS: analyze action bar ---- */
+.igihe-ps-analyze-bar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 0;
+	border-bottom: 1px solid #f0f0f1;
+	margin-bottom: 16px;
+}
+.igihe-ps-last-analysis {
+	font-size: 12px;
+	color: #50575e;
+}
+
+/* ---- PS: summary stat highlights ---- */
+.igihe-ps-stat-highlight {
+	background: #f0f6fc !important;
+}
+.igihe-ps-stat-highlight td {
+	color: #2271b1 !important;
+}
+.igihe-ps-stat-highlight td strong {
+	font-size: 1.1em;
+}
+.igihe-ps-stat-error {
+	background: #fcf0f1 !important;
+}
+.igihe-ps-stat-error td {
+	color: #d63638 !important;
+}
+
+/* ---- PS: collapsible details sections ---- */
+.igihe-ps-details {
+	margin: 12px 0 0;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+.igihe-ps-details > summary {
+	cursor: pointer;
+	font-size: 13px;
+	font-weight: 600;
+	color: #1d2327;
+	padding: 8px 12px;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	user-select: none;
+}
+.igihe-ps-details > summary::-webkit-details-marker { display: none; }
+.igihe-ps-details > summary::before {
+	content: '\25B6';
+	font-size: 9px;
+	transition: transform 0.15s;
+	display: inline-block;
+}
+.igihe-ps-details[open] > summary::before {
+	transform: rotate(90deg);
+}
+.igihe-ps-details > summary:hover {
+	color: #2271b1;
+}
+.igihe-ps-details-body {
+	padding: 0 12px 12px;
+}
+
+/* ---- PS: pipeline step progress ---- */
+.igihe-ps-steps {
+	display: flex;
+	margin: 0 0 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	overflow: visible;
+	font-size: 12px;
+}
+.igihe-ps-step {
+	flex: 1;
+	position: relative;
+	text-align: center;
+	padding: 8px 6px;
+	font-weight: 600;
+	color: #50575e;
+	background: #f6f7f7;
+	border-right: 1px solid #dcdcde;
+	line-height: 1.4;
+}
+.igihe-ps-step:first-child { border-radius: 3px 0 0 3px; }
+.igihe-ps-step:last-child  { border-right: none; border-radius: 0 3px 3px 0; }
+
+/* Chevron arrow between steps */
+.igihe-ps-step:not(:last-child)::after {
+	content: '\203A';
+	position: absolute;
+	right: -8px;
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 16px;
+	font-weight: 700;
+	color: #a7aaad;
+	line-height: 1;
+	z-index: 2;
+	pointer-events: none;
+}
+.igihe-ps-step-label {
+	display: block;
+}
+.igihe-ps-step-num {
+	display: block;
+	font-size: 10px;
+	font-weight: 400;
+	opacity: 0.65;
+}
+.igihe-ps-step-done {
+	background: #edfaef;
+	color: #00733a;
+}
+.igihe-ps-step-active {
+	background: #2271b1;
+	color: #fff;
+}
+.igihe-ps-step-active .igihe-ps-step-num {
+	opacity: 0.85;
+}
+.igihe-ps-step-pending {
+	opacity: 0.55;
+}
+
+/* ---- PS: import progress bar ---- */
+.igihe-ps-import-progress-bar-outer {
+	height: 18px;
+	background: #f0f0f1;
+	border-radius: 4px;
+	overflow: hidden;
+	margin-bottom: 6px;
+	border: 1px solid #dcdcde;
+}
+.igihe-ps-import-progress-bar-inner {
+	height: 100%;
+	background: #2271b1;
+	transition: width 0.3s ease;
+	min-width: 0;
+}
+
+/* ---- PS: step section headings ---- */
+.igihe-ps-step-h3 {
+	margin: 0 0 8px;
+}
+
+/* ---- PS: section divider ---- */
+.igihe-ps-section-divider {
+	margin: 20px 0;
+	border: none;
+	border-top: 1px solid #dcdcde;
+}
+
+/* ---- PS: status text colors ---- */
+.igihe-ps-status-auto    { color: #00a32a; }
+.igihe-ps-status-manual  { color: #2271b1; }
+.igihe-ps-status-ignored { color: #50575e; }
+.igihe-ps-status-pending { color: #d63638; font-weight: 600; }
+
+/* ---- PS: import complete indicator ---- */
+.igihe-ps-import-complete {
+	color: #00a32a;
+	font-weight: 600;
+}
+
+/* ---- PS: running state meta text ---- */
+.igihe-ps-running-meta {
+	margin-top: 4px;
+}
+
+/* ---- PS: JS-driven progress wrap ---- */
+.igihe-ps-import-progress-wrap {
+	display: none;
+	margin-top: 10px;
+}
+
+/* ---- PS: reset form ---- */
+.igihe-ps-reset-form {
+	margin-top: 12px;
+}
+
+/* ---- PS: filter bar ---- */
+.igihe-ps-filter-bar {
+	margin: 0 0 8px;
+}
+.igihe-ps-filter-bar a[aria-current="page"] {
+	font-weight: 700;
+}
+
+/* ---- PS: automap hint ---- */
+.igihe-ps-automap-hint {
+	margin-top: 4px;
+	margin-bottom: 10px;
+}
+
+/* ---- PS: inline forms ---- */
+.igihe-ps-inline-form       { display: inline; }
+.igihe-ps-inline-block-form { display: inline-block; margin-bottom: 8px; }
+
+/* ---- PS: mapping table ---- */
+.igihe-ps-mapping-table {
+	margin-bottom: 8px;
+}
+
+/* ---- PS: mapping select ---- */
+.igihe-ps-mapping-select {
+	max-width: 260px;
+}
+
+/* ---- PS: existing-byline picker (hidden until mode=existing) ---- */
+.igihe-ps-existing-wrap {
+	display: none;
+	margin-top: 4px;
+}
+.igihe-ps-byline-search {
+	max-width: 280px;
+}
+
+/* ---- PS: new name input (hidden by default, revealed by JS) ---- */
+.igihe-ps-new-name-input {
+	display: none;
+	max-width: 200px;
+	margin-top: 4px;
+}
+
+/* ---- PS: byline-current hint ---- */
+.igihe-ps-byline-current {
+	display: block;
+	font-size: 11px;
+	color: #00a32a;
+	margin-top: 2px;
+}
+
+/* ---- PS: pagination ---- */
+.igihe-ps-pagination {
+	margin-top: 8px;
+}
+
+/* ---- PS: sticky save bar on mapping form ---- */
+.igihe-ps-mapping-sticky-save {
+	position: sticky;
+	bottom: 0;
+	background: #fff;
+	border-top: 1px solid #dcdcde;
+	padding: 10px 0;
+	z-index: 10;
+}
+
+/* ---- jQuery UI autocomplete list in WP admin ---- */
+.ui-autocomplete {
+	max-height: 260px;
+	overflow-y: auto;
+	overflow-x: hidden;
+	z-index: 100000;
+}
+
+/* ---- Post Limits: table column widths (full-width span-6 card) ---- */
+.igihe-plr-col-on     { width: 4%;  }
+.igihe-plr-col-type   { width: 14%; }
+.igihe-plr-col-tax    { width: 13%; }
+.igihe-plr-col-cond   { width: 10%; }
+.igihe-plr-col-terms  { width: 22%; }
+.igihe-plr-col-limit  { width: 5%;  }
+.igihe-plr-col-action { width: 18%; }
+.igihe-plr-col-move   { width: 14%; }
+
+/* ---- Post Limits: last-column flex wrapper ---- */
+.igihe-plr-last-col {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+}
+
+/* ---- Misc admin-page utilities ---- */
+.igihe-mt-10  { margin-top: 10px; }
+.igihe-mt-8   { margin-top: 8px; }
+.igihe-mb-12  { margin-bottom: 12px; }
+.igihe-label-block { display: block; margin-bottom: 8px; }
+
+/* ---- Responsive: 960px → 3 columns ---- */
+@media (max-width: 1200px) {
+	.igihe-content-model-wrap .igihe-content-model-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-2 { grid-column: span 2 / span 2; }
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-3 { grid-column: span 3 / span 3; }
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-4 { grid-column: span 3 / span 3; }
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-5 { grid-column: span 3 / span 3; }
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-6 { grid-column: span 3 / span 3; }
+}
+
+/* ---- Responsive: 782px → single column ---- */
+@media (max-width: 782px) {
+	.igihe-content-model-wrap .igihe-content-model-grid {
+		grid-template-columns: 1fr;
+	}
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-2,
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-3,
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-4,
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-5,
+	.igihe-content-model-wrap .igihe-content-model-card.igihe-content-model-card-span-6 {
+		grid-column: span 1 / span 1;
+	}
+}

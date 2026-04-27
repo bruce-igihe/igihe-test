@@ -1,0 +1,105 @@
+/* ---- Reuse content-model grid ---- */
+.igihe-content-model-grid {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: 16px;
+	margin-top: 16px;
+}
+.igihe-content-model-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 16px;
+	min-width: 0;
+}
+.igihe-content-model-card h2 {
+	margin-top: 0;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+.igihe-content-model-card-span-2 { grid-column: span 2 / span 2; }
+.igihe-content-model-card-span-3 { grid-column: span 3 / span 3; }
+.igihe-content-model-card-span-4 { grid-column: span 4 / span 4; }
+.igihe-content-model-card-span-6 { grid-column: span 6 / span 6; }
+
+/* ---- Status dot ---- */
+.igihe-cmt-status-dot {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+.igihe-cmt-status-ok    { background: #00a32a; }
+.igihe-cmt-status-error { background: #d63638; }
+
+/* ---- Badge (pending count) ---- */
+.igihe-cmt-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background: #d63638;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	border-radius: 10px;
+	padding: 0 6px;
+	min-width: 18px;
+	height: 18px;
+	vertical-align: middle;
+	margin-left: 4px;
+}
+
+/* ---- Stat highlights (reused from content-model) ---- */
+.igihe-ps-stat-highlight    { background: #f0f6fc !important; }
+.igihe-ps-stat-highlight td { color: #2271b1 !important; }
+.igihe-ps-stat-highlight td strong { font-size: 1.1em; }
+.igihe-ps-stat-error        { background: #fcf0f1 !important; }
+.igihe-ps-stat-error td     { color: #d63638 !important; }
+
+/* ---- Progress bar ---- */
+.igihe-cmt-progress-bar-wrap {
+	height: 16px;
+	background: #f0f0f1;
+	border-radius: 8px;
+	overflow: hidden;
+	border: 1px solid #dcdcde;
+}
+.igihe-cmt-progress-bar {
+	height: 100%;
+	background: #2271b1;
+	border-radius: 8px;
+	transition: width 0.3s ease;
+	min-width: 0;
+}
+
+/* ---- Moderation action buttons ---- */
+.igihe-cmt-mod-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+.igihe-cmt-row-fading {
+	opacity: 0.4;
+	pointer-events: none;
+	transition: opacity 0.3s;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1200px) {
+	.igihe-content-model-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.igihe-content-model-card-span-4,
+	.igihe-content-model-card-span-6 { grid-column: span 3 / span 3; }
+}
+@media (max-width: 782px) {
+	.igihe-content-model-grid {
+		grid-template-columns: 1fr;
+	}
+	.igihe-content-model-card-span-2,
+	.igihe-content-model-card-span-3,
+	.igihe-content-model-card-span-4,
+	.igihe-content-model-card-span-6 { grid-column: span 1 / span 1; }
+}

@@ -1,0 +1,78 @@
+.nc-wrap .description {
+	margin-bottom: 16px;
+}
+
+.nc-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+	gap: 20px;
+	margin-top: 20px;
+}
+
+.nc-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	padding: 16px 20px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.nc-card h2 {
+	margin-top: 0;
+}
+
+.nc-full {
+	margin-top: 20px;
+}
+
+.nc-table th,
+.nc-table td {
+	vertical-align: top;
+}
+
+.nc-inline-form {
+	margin-top: 12px;
+}
+
+.nc-health-list {
+	margin: 0 0 12px;
+	padding-left: 18px;
+}
+
+.nc-instructions {
+	margin: 12px 0;
+	padding-left: 18px;
+}
+
+.nc-code {
+	overflow-x: auto;
+	background: #0f172a;
+	color: #e2e8f0;
+	padding: 14px;
+	border-radius: 6px;
+}
+
+.nc-notice {
+	padding: 10px 12px;
+	border-radius: 4px;
+	margin-bottom: 12px;
+	font-weight: 600;
+}
+
+.nc-notice-success {
+	background: #e6f4ea;
+	border: 1px solid #b7e1c1;
+	color: #1e7c3a;
+}
+
+.nc-notice-error {
+	background: #f8d7da;
+	border: 1px solid #f5c2c7;
+	color: #842029;
+}
+
+@media (max-width: 960px) {
+	.nc-grid {
+		grid-template-columns: 1fr;
+	}
+}

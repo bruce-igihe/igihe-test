@@ -1,0 +1,157 @@
+.igihe-media-wrap .description {
+	max-width: 950px;
+}
+
+.igihe-media-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 20px;
+	margin-top: 18px;
+}
+
+.igihe-media-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 20px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.igihe-media-card h2 {
+	margin-top: 0;
+	margin-bottom: 10px;
+}
+
+.igihe-inline-form {
+	margin-top: 14px;
+}
+
+.igihe-media-status-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 12px;
+	margin: 16px 0 18px;
+}
+
+.igihe-media-status-item {
+	padding: 14px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #f8fafc;
+}
+
+.igihe-media-status-item .description {
+	margin: 8px 0 0;
+}
+
+.igihe-media-actions-inline {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.igihe-media-actions-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 14px;
+}
+
+.igihe-media-progress {
+	margin-bottom: 16px;
+}
+
+.igihe-media-progress-bar {
+	width: 100%;
+	height: 12px;
+	background: #edf0f2;
+	border-radius: 999px;
+	overflow: hidden;
+	margin-bottom: 8px;
+}
+
+#igihe-media-progress-fill {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: linear-gradient(90deg, #0f766e 0%, #14b8a6 100%);
+	transition: width 0.25s ease;
+}
+
+.igihe-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.igihe-status-running {
+	background: #e0f2fe;
+	color: #075985;
+}
+
+.igihe-status-completed {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.igihe-status-failed {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+.igihe-status-pending {
+	background: #f3f4f6;
+	color: #374151;
+}
+
+.igihe-media-runs-table td,
+.igihe-media-runs-table th,
+.igihe-media-objects-table td,
+.igihe-media-objects-table th {
+	vertical-align: middle;
+}
+
+.igihe-media-objects-table code {
+	word-break: break-all;
+}
+
+.igihe-inline-form--compact {
+	margin: 0;
+}
+
+.igihe-media-run-details {
+	margin-top: 18px;
+	padding-top: 16px;
+	border-top: 1px solid #dcdcde;
+}
+
+.igihe-media-summary-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 10px;
+	margin: 10px 0 16px;
+}
+
+.igihe-media-summary-item {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 10px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f8fafc;
+}
+
+.igihe-media-run-items-table code {
+	word-break: break-all;
+}
+
+@media (max-width: 900px) {
+	.igihe-media-actions-row {
+		flex-direction: column;
+		align-items: stretch;
+	}
+}

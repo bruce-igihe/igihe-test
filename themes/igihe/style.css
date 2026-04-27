@@ -1,0 +1,67 @@
+/*
+Theme Name: IGIHE
+Theme URI: https://igihe.com
+Author: IGIHE
+Author URI: https://igihe.com
+Description: Lightweight headless companion theme for IGIHE WordPress.
+Version: 1.0.0
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: igihe-theme
+*/
+
+:root {
+	--igihe-bg: #f7f8fa;
+	--igihe-card: #ffffff;
+	--igihe-text: #1f2937;
+	--igihe-muted: #4b5563;
+	--igihe-border: #d1d5db;
+	--igihe-link: #0a58ca;
+}
+
+body {
+	background: var(--igihe-bg);
+	color: var(--igihe-text);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	line-height: 1.6;
+	margin: 0;
+}
+
+a {
+	color: var(--igihe-link);
+}
+
+.igihe-shell {
+	max-width: 860px;
+	margin: 32px auto;
+	padding: 0 16px;
+}
+
+.igihe-card {
+	background: var(--igihe-card);
+	border: 1px solid var(--igihe-border);
+	border-radius: 8px;
+	padding: 20px;
+	margin-bottom: 18px;
+}
+
+.igihe-title {
+	margin: 0 0 6px;
+	font-size: 1.75rem;
+}
+
+.igihe-meta {
+	color: var(--igihe-muted);
+	font-size: 0.92rem;
+	margin: 0 0 14px;
+}
+
+.igihe-headless-note {
+	background: #eef6ff;
+	border: 1px solid #b6d4fe;
+	border-radius: 6px;
+	padding: 10px 12px;
+	font-size: 0.92rem;
+	margin: 0 0 16px;
+}
+

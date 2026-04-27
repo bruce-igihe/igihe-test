@@ -1,0 +1,16 @@
+/cache/
+uploads/igihe-core/keys/
+/upgrade/
+/wflogs/
+/ai1wm-backups/
+/backups/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.swp
+*.swo
+*.bak
+node_modules/

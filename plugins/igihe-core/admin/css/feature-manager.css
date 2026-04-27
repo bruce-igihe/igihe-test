@@ -1,0 +1,122 @@
+.igihe-features-page {
+	max-width: 1200px;
+}
+
+.igihe-features-header {
+	margin-bottom: 20px;
+}
+
+.igihe-features-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: 20px;
+}
+
+.igihe-feature-card {
+	background: #fff;
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	padding: 20px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.igihe-feature-card.is-enabled {
+	border-color: #cfe7d6;
+}
+
+.igihe-feature-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.igihe-feature-title h3 {
+	margin: 0 0 6px;
+	font-size: 16px;
+}
+
+.igihe-feature-title .description {
+	margin: 0;
+	color: #5f6368;
+}
+
+.igihe-feature-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	font-size: 12px;
+	color: #555;
+}
+
+.igihe-badge {
+	display: inline-flex;
+	align-items: center;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+.igihe-badge.is-enabled {
+	background: #e6f4ea;
+	color: #1e7c3a;
+}
+
+.igihe-badge.is-disabled {
+	background: #f1f1f1;
+	color: #666;
+}
+
+.igihe-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+}
+
+.igihe-switch input {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+}
+
+.igihe-switch-slider {
+	width: 44px;
+	height: 24px;
+	background: #c7c7c7;
+	border-radius: 12px;
+	position: relative;
+	transition: background 0.2s ease;
+}
+
+.igihe-switch-slider::before {
+	content: '';
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 18px;
+	height: 18px;
+	background: #fff;
+	border-radius: 50%;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+	transition: transform 0.2s ease;
+}
+
+.igihe-switch input:checked + .igihe-switch-slider {
+	background: #2271b1;
+}
+
+.igihe-switch input:checked + .igihe-switch-slider::before {
+	transform: translateX(20px);
+}
+
+.igihe-features-actions {
+	margin-top: 24px;
+}
